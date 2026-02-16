@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicios Tailwind Personalizados</title>
+  <link href="./dist/output.css" rel="stylesheet">
+</head>
+<body class="p-10 space-y-10">
+
+  <!-- Ejercicio 1: Colores con breakpoints -->
+  <section class="space-y-4">
+    <h2 class="text-2xl font-bold">Colores customRed con Breakpoints</h2>
+    <div class="h-24 flex items-center justify-center text-white 
+                bg-customRed-150 
+                xs:bg-customRed-340 
+                sm:bg-customRed-530 
+                md:bg-customRed-720 
+                lg:bg-customRed-910 
+                xl:bg-red-950">
+      Cambia de color según el tamaño de pantalla
+    </div>
+  </section>
+
+  <!-- Ejercicio 2: Espaciado personalizado -->
+  <section>
+    <h2 class="text-2xl font-bold">Espaciado Personalizado 72</h2>
+    <div class="bg-blue-500 w-40 h-40 mt-72 flex items-center justify-center text-white">
+      mt-72 (25rem / 400px)
+    </div>
+  </section>
+
+  <!-- Ejercicio 3: Breakpoint apple-watch -->
+  <section>
+    <h2 class="text-2xl font-bold">Breakpoint Apple Watch (352px)</h2>
+    <div class="bg-green-500 apple-watch:bg-yellow-500 p-6 text-white">
+      Cambia a amarillo en 352px
+    </div>
+  </section>
+
+</body>
+</html>
